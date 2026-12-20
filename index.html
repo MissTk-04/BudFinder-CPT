@@ -54,10 +54,12 @@
 </select>
 
 <button id="exploreBtn">Explore Dispensaries</button>
+    <div id="results"></div>
 
 <script>
     const areaDropdown = document.getElementById("area");
     const exploreButton = document.getElementById("exploreBtn");
+    const resultsDiv = document.getElementById("results");
 
 exploreButton.addEventListener("click", function() {
     const selectedArea = areaDropdown.value;
@@ -65,7 +67,7 @@ exploreButton.addEventListener("click", function() {
     if (selectedArea === "") {
         alert("Please select your area first.");
     } else {
-        console.log("Searching dispensaries in " + selectedArea);
+        resultsDiv.textContent = "Showing dispensaries in " + selectedArea;
     }
 
 });
