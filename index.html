@@ -62,7 +62,9 @@
     "The Spot Parow",
     "Nature's Farmacy"
 ];
-    console.log(dispensaries[0]);
+    for (const dispensary of dispensaries) {
+    console.log(dispensary);
+}
     const areaDropdown = document.getElementById("area");
     const exploreButton = document.getElementById("exploreBtn");
     const resultsDiv = document.getElementById("results");
