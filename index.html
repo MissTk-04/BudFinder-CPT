@@ -44,7 +44,7 @@
     <p>Discover dispensaries, explore locations and compare published prices around Cape Town.</p>
 
     <select id="area">
-    <option>Select your area</option>
+    <option value="">Select your area</option>
     <option>Cape Town CBD</option>
     <option>Bellville</option>
     <option>Parow</option>
@@ -62,9 +62,11 @@
 exploreButton.addEventListener("click", function() {
     const selectedArea = areaDropdown.value;
 
-    alert("You selected " + selectedArea);
+    if (selectedArea === "") {
+        alert("Please select your area first.");
+    }
 
-    });
+});
     
 </script>
 
